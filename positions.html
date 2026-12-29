@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Open positions · Join the LAFD · THE 213</title>
+  <meta name="description" content="All open positions at the LAFD on THE 213. Pick one and apply.">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" href="assets/img/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/join.css?v=3">
+</head>
+<body>
+<!--
+  The positions come from assets/data/positions.json. Add and remove them in the admin panel (admin.the213.org).
+  positions.html shows the list, positions.html?position=<id> shows one position with its application form.
+-->
+
+  <p class="notice-bar">A roleplay department of THE 213</p>
+  <header class="header">
+    <div class="wrap header-in">
+      <a class="logo" href="./" aria-label="Join LAFD home"><img src="assets/img/seal.webp" alt="" width="46" height="46"><span>JOIN<b>LAFD</b></span></a>
+      <button class="menu-btn" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+      <nav class="menu" aria-label="Main">
+        <a href="./#requirements">Requirements</a>
+        <a href="./#process">Selection process</a>
+        <a href="./#ranks">Ranks</a>
+        <a href="positions.html" aria-current="page">Open positions</a>
+        <a href="./#faq">FAQs</a>
+        <a href="https://lafd.the213.org">LAFD home</a>
+        <a class="menu-apply" href="./#apply">Apply</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- the list -->
+    <div id="list-view">
+      <section class="page-head">
+        <div class="wrap">
+          <h1>Open positions</h1>
+          <p>Pick a position to read what the job is and apply for it.</p>
+        </div>
+      </section>
+      <section class="wrap jobs-wrap">
+        <p class="jobs-note" role="status">Loading…</p>
+        <ul class="jobs"></ul>
+      </section>
+    </div>
+
+    <!-- one position -->
+    <div id="job-view" hidden>
+      <section class="page-head">
+        <div class="wrap">
+          <a class="back" href="positions.html">All open positions</a>
+          <h1 data-job="title"></h1>
+          <p data-job="meta"></p>
+        </div>
+      </section>
+      <section class="wrap job-body">
+        <div>
+          <h2>The job</h2>
+          <p class="job-text" data-job="description"></p>
+        </div>
+        <div data-job="needs">
+          <h2>Requirements</h2>
+          <ul class="ticks" data-job="requirements"></ul>
+        </div>
+      </section>
+
+      <section class="apply" id="apply">
+        <div class="wrap apply-in">
+          <div class="apply-head">
+            <h2>Application</h2>
+            <p>Log in with Discord first. The bot messages you there with the result, so you need to be in <a href="#" data-discord>our Discord</a>.</p>
+          </div>
+
+          <div class="form gate" data-gate>
+            <p class="gate-text" role="status">Loading…</p>
+            <a class="btn" data-login hidden>Log in with Discord</a>
+          </div>
+
+          <form class="form" id="position-form" novalidate hidden>
+            <p class="signed-in"><img alt="" width="40" height="40" hidden><span>Logged in as <b></b></span><a data-login>Not you?</a></p>
+            <fieldset>
+              <legend>About you</legend>
+              <div class="row">
+                <label class="field">Character name
+                  <input name="character" type="text" autocomplete="off" placeholder="First and last name" required>
+                </label>
+                <label class="field field-small">Age
+                  <input name="age" type="number" min="1" max="99" inputmode="numeric" required>
+                </label>
+              </div>
+              <div class="row row-half">
+                <label class="field">Date of birth (optional)
+                  <input name="dob" type="text" maxlength="10" pattern="[0-9]{1,2}/[0-9]{1,2}/[0-9]{4}" inputmode="numeric" autocomplete="off" placeholder="MM/DD/YYYY">
+                </label>
+                <label class="field">Serial number (optional)
+                  <input name="serial" type="text" maxlength="6" autocomplete="off" placeholder="If you're a member">
+                </label>
+              </div>
+              <label class="field">When are you usually online?
+                <input name="availability" type="text" placeholder="e.g. weekday evenings, most weekends" required>
+              </label>
+              <label class="field">Time zone
+                <input name="timezone" type="text" autocomplete="off" placeholder="e.g. CET or GMT+1" required>
+              </label>
+            </fieldset>
+
+            <fieldset>
+              <legend>The position</legend>
+              <label class="field">What experience do you have that fits this position?
+                <textarea name="experience" rows="4" required></textarea>
+              </label>
+              <label class="field">Why do you want this position?
+                <textarea name="why" rows="5" minlength="100" required></textarea>
+                <small class="count" data-count-for="why"></small>
+              </label>
+              <label class="field">What are you good at, and what do you still need to work on?
+                <textarea name="strengths" rows="3" required></textarea>
+              </label>
+              <label class="field">You and someone on your crew disagree about how to handle something. What do you do?
+                <textarea name="conflict" rows="3" required></textarea>
+              </label>
+            </fieldset>
+
+            <label class="check">
+              <input name="rules" type="checkbox" required>
+              <span>I've read and will follow the <a href="https://the213.org/rules.html">server rules</a>.</span>
+            </label>
+            <label class="hp" aria-hidden="true">Website<input name="website" type="text" tabindex="-1" autocomplete="off"></label>
+
+            <div class="submit">
+              <button class="btn" type="submit">Send application</button>
+              <p class="msg" role="status"></p>
+            </div>
+          </form>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-in">
+      <a class="logo" href="./" aria-label="Join LAFD home"><img src="assets/img/seal.webp" alt="" width="46" height="46"><span>JOIN<b>LAFD</b></span></a>
+      <ul>
+        <li><a href="./#apply">Apply</a></li>
+        <li><a href="positions.html">Open positions</a></li>
+        <li><a href="./#requirements">Requirements</a></li>
+      </ul>
+      <ul>
+        <li><a href="./#process">Selection process</a></li>
+        <li><a href="./#ranks">Ranks</a></li>
+        <li><a href="./#faq">FAQs</a></li>
+      </ul>
+      <ul>
+        <li><a href="https://lafd.the213.org">LAFD home</a></li>
+        <li><a href="https://the213.org">THE 213</a></li>
+        <li><a href="#" data-discord>Discord</a></li>
+      </ul>
+    </div>
+    <p class="wrap footer-bottom">© <span data-year>2026</span> THE 213. A roleplay department on a FiveM server. Not affiliated with the real Los Angeles Fire Department or the City of Los Angeles.</p>
+  </footer>
+
+  <script src="assets/js/join.js?v=1"></script>
+  <script src="assets/js/positions.js?v=1"></script>
+</body>
+</html>

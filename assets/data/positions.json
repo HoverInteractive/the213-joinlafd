@@ -1,0 +1,91 @@
+[
+  {
+    "id": "battalion-chief-battalion-18",
+    "title": "Battalion Chief",
+    "rank": "bc",
+    "unit": "Battalion 18",
+    "description": "The Battalion Chief is in charge of Battalion 18, which has Fire Stations 34 and 94. This position takes command at larger incidents, supervises the station commanders and makes sure both stations have the people, training and equipment they need. The Battalion Chief is the highest rank in our stations.",
+    "requirements": [
+      "Command experience in fire, medical or law enforcement roleplay, on any server",
+      "Able to run a large scene over the radio with several units",
+      "Good at leading people and at organizing",
+      "Time to be there regularly for both stations",
+      "A final review after the Hiring Board has voted"
+    ]
+  },
+  {
+    "id": "station-commander-captain-ii-station-94",
+    "title": "Station Commander (Captain II)",
+    "rank": "fcapt2",
+    "unit": "Fire Station 94",
+    "description": "The Captain II runs Fire Station 94, the largest of our two stations, with two engines, a truck company, two rescues and a brush patrol. This position supervises the other captains at the station, handles promotions and hiring together with the Hiring Board, and works as company officer on calls.",
+    "requirements": [
+      "Supervisory experience in fire, medical or law enforcement roleplay, on any server",
+      "Knows how engine, truck and rescue companies work together, or is willing to learn it",
+      "Able to coach people and to correct them when needed",
+      "A final review after the Hiring Board has voted"
+    ]
+  },
+  {
+    "id": "station-commander-captain-i-station-34",
+    "title": "Station Commander (Captain I)",
+    "rank": "fcapt1",
+    "unit": "Fire Station 34",
+    "description": "The Captain I runs Fire Station 34, with one engine and two rescues. This position leads the crew on calls, plans drills, keeps the records of the members up to date and is the first person they go to with questions.",
+    "requirements": [
+      "Fire or medical roleplay experience, on any server",
+      "Experience leading a team, or a clear idea of how you would do it",
+      "Calm and clear on the radio",
+      "A final review after the Hiring Board has voted"
+    ]
+  },
+  {
+    "id": "company-officer-captain-i-station-94",
+    "title": "Company Officer (Captain I)",
+    "rank": "fcapt1",
+    "unit": "Fire Station 94",
+    "description": "The company officer leads one crew at Fire Station 94, on the engine or on the truck. You decide what your crew does on scene, report to the incident commander and train your people between calls.",
+    "requirements": [
+      "Fire or medical roleplay experience, on any server",
+      "Able to make decisions quickly and explain them afterwards",
+      "Calm and clear on the radio",
+      "A final review after the Hiring Board has voted"
+    ]
+  },
+  {
+    "id": "engineer",
+    "title": "Engineer",
+    "rank": "eng",
+    "unit": "Fire Stations 34 and 94",
+    "description": "The Engineer drives the engine and runs the pump. You get the crew there safely, place the engine in the right spot and make sure there is water when the crew needs it.",
+    "requirements": [
+      "Drives large vehicles well in the game, also with traffic around",
+      "Knows the map around our stations, or is willing to learn it",
+      "Willingness to do the driver training"
+    ]
+  },
+  {
+    "id": "apparatus-operator",
+    "title": "Apparatus Operator",
+    "rank": "ao",
+    "unit": "Truck 94",
+    "description": "The Apparatus Operator drives Truck 94 and operates the aerial ladder. You work with the truck company on ladders, forcible entry and ventilation.",
+    "requirements": [
+      "Drives large vehicles well in the game, also with traffic around",
+      "Good feeling for where to place the truck at a scene",
+      "Willingness to do the driver and ladder training"
+    ]
+  },
+  {
+    "id": "paramedic-instructor",
+    "title": "Paramedic Instructor (Firefighter III)",
+    "rank": "ff3",
+    "unit": "Paramedic Training Unit",
+    "description": "The Paramedic Instructor trains members of both stations in medical care and gives them the Paramedic certificate when they are ready. You plan the lessons, take the tests and also work on a rescue ambulance yourself.",
+    "requirements": [
+      "Medical roleplay experience, on any server",
+      "Able to explain things in a simple way",
+      "Time to give training regularly"
+    ]
+  }
+]

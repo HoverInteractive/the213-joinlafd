@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Join the LAFD · THE 213</title>
+  <meta name="description" content="Join the LAFD on THE 213. Requirements, the selection process, the ranks and the application.">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" href="assets/img/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/join.css?v=3">
+</head>
+<body>
+<!--
+  Image placeholders: every <div class="ph" data-ph="..."> is a spot for a screenshot.
+  Change the pictures in the admin panel (admin.the213.org), or put another image inside:  <div class="ph"><img src="assets/img/hero.webp" alt=""></div>
+  Open or close recruiting in the admin panel, or at the top of assets/js/join.js (HIRING).
+-->
+
+  <p class="notice-bar">A roleplay department of THE 213</p>
+  <header class="header">
+    <div class="wrap header-in">
+      <a class="logo" href="./" aria-label="Join LAFD home"><img src="assets/img/seal.webp" alt="" width="46" height="46"><span>JOIN<b>LAFD</b></span></a>
+      <button class="menu-btn" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+      <nav class="menu" aria-label="Main">
+        <a href="#requirements">Requirements</a>
+        <a href="#process">Selection process</a>
+        <a href="#ranks">Ranks</a>
+        <a href="positions.html">Open positions</a>
+        <a href="#faq">FAQs</a>
+        <a href="https://lafd.the213.org">LAFD home</a>
+        <a class="menu-apply" href="#apply">Apply</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="ph hero-img" data-ph="Screenshot: crew in front of an engine"><img src="assets/img/firefighters-with-a-hose.webp" alt="Two LAFD firefighters with a hose at a house fire"></div>
+      <div class="wrap hero-text">
+        <h1>Become a firefighter <span>for the City of Los Angeles</span></h1>
+        <p class="hero-state" data-hiring-title>Applications are open</p>
+        <a class="btn" href="#process">See the selection process</a>
+      </div>
+    </section>
+
+    <section class="block wrap" id="requirements">
+      <h2>Before you apply</h2>
+      <div class="cards">
+        <article class="card"><h3>Discord and microphone</h3><p>You're a member of our Discord and you have a microphone that works. We talk on the radio the whole shift.</p></article>
+        <article class="card"><h3>Server rules</h3><p>You've read the <a href="https://the213.org/rules.html">server rules</a>. Members of the LAFD follow the same ones as everybody else.</p></article>
+        <article class="card"><h3>Time to train</h3><p>You have time for the drill tower and a few training shifts. No fire or medical roleplay experience needed.</p></article>
+      </div>
+    </section>
+
+    <section class="ranks" id="ranks">
+      <div class="ph ranks-img" data-ph="Screenshot: crew at Fire Station 94"><img src="assets/img/training-engine.webp" alt="The training engine of the LAFD" loading="lazy"></div>
+      <div class="wrap ranks-in">
+        <h2>Where you start and where you can go</h2>
+        <div class="rank-cols">
+          <div><h3>Firefighter I</h3><p>Everyone starts here, at the Drill Tower and then on a crew.</p></div>
+          <div><h3>Firefighter II</h3><p>You finished your training and work without someone next to you.</p></div>
+          <div><h3>Firefighter III</h3><p>An experienced member who shows new people how it's done.</p></div>
+        </div>
+        <p class="ranks-next">After that you can drive as an <b>Engineer</b> on the engine or an <b>Apparatus Operator</b> on the truck, or go for <b>Captain</b> and lead a crew.</p>
+      </div>
+    </section>
+
+    <section class="block wrap">
+      <h2>What you can do here</h2>
+      <ul class="tiles">
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c1 4 5 5.5 5 10.5a5 5 0 0 1-10 0c0-2 1-3.5 2-4.5 0 1.5.7 2.5 1.5 3C10.5 9 10 6 12 3Z"/></svg><h3>Engine company</h3><p>First in with water. Engines 34, 94 and 294.</p></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3v18M17 3v18M7 7h10M7 12h10M7 17h10"/></svg><h3>Truck company</h3><p>Ladders, forcible entry and ventilation on Truck 94.</p></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6Z"/></svg><h3>Rescue ambulance</h3><p>Treat patients on scene and take them to the hospital.</p></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h4l3-7 4 14 3-7h4"/></svg><h3>Paramedic</h3><p>A certificate you earn at the Paramedic Training Unit, at any rank.</p></li>
+      </ul>
+    </section>
+
+    <section class="process" id="process">
+      <div class="wrap">
+        <h2>Selection process</h2>
+        <ol class="steps">
+          <li><h3>Application</h3><p>Fill in the form on this page. The Hiring Board reads every one and votes on it.</p></li>
+          <li><h3>Interview</h3><p>A short voice interview in Discord with a captain.</p></li>
+          <li><h3>Drill Tower</h3><p>Hose, ladders, the radio and basic medical care, with an instructor.</p></li>
+          <li><h3>Practical test</h3><p>Run a fire and a medical call while an instructor watches.</p></li>
+          <li><h3>Your first station</h3><p>You join a crew at Fire Station 34 or 94 and ride along with a senior firefighter.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="more">
+      <div class="ph" data-ph="Screenshot: Fire Station 34"><img src="assets/img/engines-at-the-station.webp" alt="Two LAFD engines at a fire station" loading="lazy"></div>
+      <div class="more-text">
+        <h2>Looking for a specific position?</h2>
+        <p>Captains, engineers and other positions have their own applications. You don't have to be in the LAFD already to apply for one.</p>
+        <a class="btn" href="positions.html">Open positions</a>
+      </div>
+    </section>
+
+    <section class="apply" id="apply">
+      <div class="wrap apply-in">
+        <div class="apply-head">
+          <h2>Firefighter application</h2>
+          <p>Log in with Discord first. The bot messages you there with the result, so you need to be in <a href="#" data-discord>our Discord</a>.</p>
+        </div>
+        <div>
+          <p class="apply-closed" hidden>Applications are closed right now. We announce in our <a href="#" data-discord>Discord</a> when they open.</p>
+
+          <div class="form gate" data-gate>
+            <p class="gate-text" role="status">Loading…</p>
+            <a class="btn" data-login hidden>Log in with Discord</a>
+          </div>
+
+          <form class="form" id="lafd-form" novalidate hidden>
+            <p class="signed-in"><img alt="" width="40" height="40" hidden><span>Logged in as <b></b></span><a data-login>Not you?</a></p>
+            <fieldset>
+              <legend>About you</legend>
+              <label class="field">Age
+                <input name="age" type="number" min="1" max="99" inputmode="numeric" required>
+              </label>
+              <label class="field">When are you usually online?
+                <input name="availability" type="text" placeholder="e.g. weekday evenings, most weekends" required>
+              </label>
+              <label class="field">Fire or medical roleplay experience (none is fine)
+                <textarea name="experience" rows="3" required></textarea>
+              </label>
+            </fieldset>
+
+            <fieldset>
+              <legend>Your firefighter</legend>
+              <label class="field">Character name
+                <input name="character" type="text" autocomplete="off" placeholder="First and last name" required>
+              </label>
+              <label class="field">Why the LAFD?
+                <textarea name="why" rows="4" minlength="100" required></textarea>
+                <small class="count" data-count-for="why"></small>
+              </label>
+              <label class="field">You're first on scene at a crash. One driver is trapped, the other is walking around. What do you do?
+                <textarea name="scenario" rows="4" required></textarea>
+              </label>
+            </fieldset>
+
+            <label class="check">
+              <input name="rules" type="checkbox" required>
+              <span>I've read and will follow the <a href="https://the213.org/rules.html">server rules</a>.</span>
+            </label>
+            <label class="hp" aria-hidden="true">Website<input name="website" type="text" tabindex="-1" autocomplete="off"></label>
+
+            <div class="submit">
+              <button class="btn" type="submit">Send application</button>
+              <p class="msg" role="status"></p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="block wrap faq" id="faq">
+      <h2>FAQs</h2>
+      <details>
+        <summary>Do I need fire or medical experience?</summary>
+        <p>No. Everyone goes through the Drill Tower, so you learn how we do things from the start.</p>
+      </details>
+      <details>
+        <summary>Do I have to be a paramedic?</summary>
+        <p>No. Paramedic is a certificate you can train for after you join. It isn't tied to your rank.</p>
+      </details>
+      <details>
+        <summary>Can I choose my station?</summary>
+        <p>You can say which one you'd like. Where you go depends on which crews need people.</p>
+      </details>
+      <details>
+        <summary>How do I hear back?</summary>
+        <p>Our Discord bot messages you when there's a decision on your application. Keep your DMs open for our server.</p>
+      </details>
+      <details>
+        <summary>I was denied. Can I apply again?</summary>
+        <p>Yes, after 7 days. Read the reason in the bot's message and work on that first.</p>
+      </details>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-in">
+      <a class="logo" href="./" aria-label="Join LAFD home"><img src="assets/img/seal.webp" alt="" width="46" height="46"><span>JOIN<b>LAFD</b></span></a>
+      <ul>
+        <li><a href="#apply">Apply</a></li>
+        <li><a href="positions.html">Open positions</a></li>
+        <li><a href="#requirements">Requirements</a></li>
+      </ul>
+      <ul>
+        <li><a href="#process">Selection process</a></li>
+        <li><a href="#ranks">Ranks</a></li>
+        <li><a href="#faq">FAQs</a></li>
+      </ul>
+      <ul>
+        <li><a href="https://lafd.the213.org">LAFD home</a></li>
+        <li><a href="https://the213.org">THE 213</a></li>
+        <li><a href="#" data-discord>Discord</a></li>
+      </ul>
+    </div>
+    <details class="wrap credits">
+      <summary>Photo credits</summary>
+      <ul>
+        <li><a href="https://commons.wikimedia.org/wiki/File:LAFD_Firefighters.jpg">Firefighters with a hose</a> by Chris Lee, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Los_Angeles_Fire_Department_Training_Engine_during_2015_graduation.jpg">Training engine</a> by Los Angeles Fire Department, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Los_Angeles_Fire_Dept_(15386213208).jpg">Engines at the station</a> by Tony Hisgett, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li>
+      </ul>
+      <p>Photos from Wikimedia Commons, made smaller, and some cropped or edited.</p>
+    </details>
+    <p class="wrap footer-bottom">© <span data-year>2026</span> THE 213. A roleplay department on a FiveM server. Not affiliated with the real Los Angeles Fire Department or the City of Los Angeles.</p>
+  </footer>
+
+  <script src="assets/js/join.js?v=1"></script>
+</body>
+</html>
